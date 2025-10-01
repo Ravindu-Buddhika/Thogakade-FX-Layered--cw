@@ -1,0 +1,23 @@
+package repository;
+
+import javafx.collections.ObservableList;
+import modle.Customer;
+import modle.Item;
+import modle.Order;
+import modle.OrderItem;
+
+import java.sql.ResultSet;
+
+public interface PlaceOrderRepository {
+    ResultSet searchCustomer(String name);
+    void additems(OrderItem item);
+    void deleteOders(OrderItem item);
+    ResultSet searchItems(String itemName);
+    ObservableList<Item> LoadAllItems();
+    void UpdateOrder(Order order);
+    void addcustomer(Customer customer);
+    String getLastOrder();
+    void getItemsFromStock(String orderID,int Qty);
+    void putItemsIntoStock(String orderId,String itemId);
+
+}

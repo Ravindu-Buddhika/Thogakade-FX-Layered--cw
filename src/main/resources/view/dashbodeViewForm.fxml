@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="316.0" prefWidth="600.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashbodeController">
+   <children>
+      <ImageView fitHeight="341.0" fitWidth="330.0" layoutX="22.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/logo.jpg" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnPlaceOrder" layoutX="352.0" layoutY="64.0" mnemonicParsing="false" onAction="#clickPlaceOrder" prefHeight="36.0" prefWidth="198.0" style="-fx-background-color: #36ab00;" text="Order" textFill="WHITE" textOverrun="CLIP">
+         <font>
+            <Font name="SansSerif Bold" size="19.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnInventory" layoutX="352.0" layoutY="122.0" mnemonicParsing="false" onAction="#clickInventory" prefHeight="36.0" prefWidth="198.0" style="-fx-background-color: #36ab00;" text="Invetory" textFill="WHITE">
+         <font>
+            <Font name="SansSerif Bold" size="19.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnCustomers" layoutX="352.0" layoutY="175.0" mnemonicParsing="false" onAction="#clickCustomers" prefHeight="36.0" prefWidth="198.0" style="-fx-background-color: #36ab00;" text="Customers" textFill="WHITE">
+         <font>
+            <Font name="SansSerif Bold" size="19.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnCheckOrders" layoutX="352.0" layoutY="228.0" mnemonicParsing="false" onAction="#clickCheckOrders" prefHeight="36.0" prefWidth="198.0" style="-fx-background-color: #36ab00;" text="Orders" textFill="WHITE">
+         <font>
+            <Font name="SansSerif Bold" size="19.0" />
+         </font>
+      </Button>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#36ab00" height="16.0" layoutY="321.0" stroke="#80ff49" strokeType="INSIDE" width="459.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#36ab00" height="16.0" layoutX="141.0" stroke="#80ff49" strokeType="INSIDE" width="459.0" />
+   </children>
+</AnchorPane>

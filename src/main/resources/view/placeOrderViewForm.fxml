@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="673.0" prefWidth="1004.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PlaceOderViewFormController">
+    <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#36ab00" height="588.0" layoutY="87.0" stroke="#36ab00" strokeType="INSIDE" width="422.0" />
+      <ImageView fitHeight="588.0" fitWidth="726.0" layoutX="430.0" layoutY="60.0" opacity="0.16" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/logo.jpg" />
+         </image>
+      </ImageView>
+        <TextField fx:id="txtCustomerEmail" layoutX="181.0" layoutY="197.0" />
+        <TextField fx:id="txtContactNumber" layoutX="181.0" layoutY="102.0" onKeyReleased="#searchCustomer" />
+        <TextField fx:id="txtCustomerName" layoutX="181.0" layoutY="134.0" />
+        <TextField fx:id="txtCustomerAddress" layoutX="181.0" layoutY="166.0" />
+        <Spinner fx:id="txtItemQTY" layoutX="917.0" layoutY="479.0" prefHeight="25.0" prefWidth="73.0" />
+        <TableView fx:id="tblItem" layoutX="435.0" layoutY="130.0" prefHeight="261.0" prefWidth="553.0" style="-fx-background-color: transparent;">
+            <columns>
+                <TableColumn fx:id="colItemID" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="colItemName" prefWidth="113.0" text="Name" />
+                <TableColumn fx:id="coltemDiscription" prefWidth="208.0" text="Description" />
+                <TableColumn fx:id="colItemPrice" prefWidth="94.0" text="Price" />
+                <TableColumn fx:id="colItemStock" prefWidth="62.0" text="Stock" />
+                <TableColumn prefWidth="75.0" text="ID" />
+                <TableColumn prefWidth="75.0" text="ID" />
+            </columns>
+        </TableView>
+        <Button fx:id="btnClear" layoutX="928.0" layoutY="606.0" mnemonicParsing="false" onAction="#clearBtnClicked" prefHeight="25.0" prefWidth="51.0" style="-fx-background-color: #36ab00;" text="Clear" textFill="#fffafa" />
+        <TableView fx:id="tblCart" layoutX="35.0" layoutY="326.0" prefHeight="200.0" prefWidth="367.0">
+            <columns>
+                <TableColumn fx:id="colCartID" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="colCartName" prefWidth="105.0" text="Name" />
+                <TableColumn fx:id="colCartQTY" prefWidth="43.0" text="QTY" />
+                <TableColumn fx:id="colCartDis" prefWidth="45.0" text="Dis" />
+                <TableColumn fx:id="colCartPrice" prefWidth="98.0" text="Price" />
+            </columns>
+        </TableView>
+        <TextField fx:id="txtSearItem" layoutX="435.0" layoutY="102.0" onKeyReleased="#SearchItem" prefHeight="25.0" prefWidth="553.0" />
+        <TextField fx:id="txtItemID" layoutX="844.0" layoutY="401.0" />
+        <Label layoutX="44.0" layoutY="106.0" text="Contact Number" textFill="#fcfcfc" />
+        <Label layoutX="44.0" layoutY="138.0" text="Customer Name" textFill="#fcfcfc" />
+        <Label layoutX="44.0" layoutY="170.0" text="Address" textFill="#fcfcfc" />
+        <Label layoutX="44.0" layoutY="201.0" text="Email" textFill="#fcfcfc" />
+        <TextField fx:id="txtCustomerID" layoutX="181.0" layoutY="229.0" promptText="C" text="C" />
+        <Label layoutX="44.0" layoutY="233.0" text="Cusrimer ID" textFill="#fcfcfc" />
+        <TextField fx:id="txtItemName" layoutX="844.0" layoutY="442.0" />
+        <Button fx:id="btnAdd" layoutX="805.0" layoutY="606.0" mnemonicParsing="false" onAction="#addBtnClicked" prefHeight="25.0" prefWidth="51.0" style="-fx-background-color: #36ab00;" text="Add" textFill="WHITE" />
+        <TextField fx:id="txtDiscount" layoutX="844.0" layoutY="517.0" text="0" />
+        <TextField fx:id="txtTotal" layoutX="305.0" layoutY="526.0" prefHeight="25.0" prefWidth="97.0" />
+        <Button fx:id="btDel" layoutX="867.0" layoutY="606.0" mnemonicParsing="false" onAction="#clikedBtnDel" style="-fx-background-color: #36ab00;" text="Delete" textFill="WHITE" />
+        <TextField fx:id="txtOderID" layoutX="305.0" layoutY="293.0" prefHeight="25.0" prefWidth="97.0" />
+        <Label layoutX="692.0" layoutY="405.0" text="Item ID" textFill="#36ab00">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+        <Label layoutX="694.0" layoutY="446.0" text="Item Name" textFill="#36ab00">
+         <font>
+            <Font name="SansSerif Bold" size="12.0" />
+         </font></Label>
+        <Label layoutX="697.0" layoutY="483.0" text="Item Quantity" textFill="#36ab00">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+        <Label layoutX="699.0" layoutY="521.0" text="Discount" textFill="#36ab00">
+         <font>
+            <Font name="SansSerif Bold" size="12.0" />
+         </font></Label>
+        <TextField fx:id="txtItemPrice" layoutX="844.0" layoutY="553.0" />
+        <Label layoutX="697.0" layoutY="557.0" text="Item Price" textFill="#36ab00">
+         <font>
+            <Font name="SansSerif Bold" size="12.0" />
+         </font></Label>
+        <Button fx:id="btnCheckOut" layoutX="305.0" layoutY="606.0" mnemonicParsing="false" onAction="#clickedCheckOut" prefHeight="25.0" prefWidth="97.0" style="-fx-background-color: #6fd01b;" text="Count Total" textFill="WHITE" />
+        <Button fx:id="btnDone" layoutX="218.0" layoutY="606.0" mnemonicParsing="false" onAction="#clickedDone" style="-fx-background-color: #ffffff;" text="Cheack out" textFill="#36ab00" />
+        <Button fx:id="btnAddCustomer" layoutX="349.0" layoutY="102.0" mnemonicParsing="false" onAction="#AddCustomer" prefHeight="25.0" prefWidth="53.0" style="-fx-background-color: #5b5b5b;" text="Add" textFill="#eeeeee" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#36ab00" height="86.0" layoutY="-2.0" stroke="#36ab00" strokeType="INSIDE" width="1018.0" />
+    </children>
+</AnchorPane>
