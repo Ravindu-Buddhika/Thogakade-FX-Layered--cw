@@ -9,7 +9,7 @@ public class DBConnection {
     private static DBConnection instance;
 
     private DBConnection() throws SQLException {
-        connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/thogakade","root","1234");
+        connection = DriverManager.getConnection("xxxxxxxxxxxxxxxxxxxxxxxx","xxxxx","xxxx");
     }
     public Connection getConnection(){
         return connection;
